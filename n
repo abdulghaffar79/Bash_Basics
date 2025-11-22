@@ -1,0 +1,26 @@
+#!/bin/bash
+echo "Enter your Name"
+read user_name
+echo "Hello $user_name, Welcome to DevOps Course" 
+
+
+
+
+#!/bin/bash
+# This script demonstrates how to use variables in Bash
+# Define variables
+name="Ali"
+course="Cloud Administration"
+# Use variables in output
+echo "Student Name: $name"
+echo "Enrolled Course: $course"
+
+
+#!/bin/bash
+# This script shows how to use comments in Bash
+# Define a number
+number=5
+# Multiply the number by 2 and print result
+result=$((number * 2)) # Arithmetic operation
+# Print the result
+echo "The double of $number is $result"
